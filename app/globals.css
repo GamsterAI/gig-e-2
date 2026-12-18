@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f4f7f5;
+  --foreground: #18181b;
+  --card: #ffffff;
+  --primary: #059669;
+  --urgent: #e11d48;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-noto-sans-tc);
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(16, 185, 129, 0.08), transparent 40%),
+    radial-gradient(circle at top right, rgba(244, 63, 94, 0.05), transparent 35%),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-noto-sans-tc), "Noto Sans TC", "PingFang HK",
+    "Microsoft JhengHei", sans-serif;
+}
